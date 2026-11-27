@@ -211,7 +211,7 @@ alt_greater: alt_greater {
  };
 
 
-  parens_left: parens_left {
+  LPAR_RPAR_left: LPAR_RPAR_left {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp LPAR &kp RPAR &kp LEFT>;
@@ -229,6 +229,45 @@ alt_greater: alt_greater {
           , <&macro_release &kp LALT>
           ;
 };
+
+ // Пого: зажать ВНИЗ + нажать Удар (X)
+        silksong_pogo: silksong_pogo {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <20>;
+            bindings
+                = <&macro_press &kp DOWN>
+                , <&macro_tap &kp X>
+                , <&macro_release &kp DOWN>
+                ;
+        };
+
+        // Умение / Инструмент ВВЕРХ: зажать ВВЕРХ + нажать F
+        silksong_skill_up: silksong_skill_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <20>;
+            bindings
+                = <&macro_press &kp UP>
+                , <&macro_tap &kp F>
+                , <&macro_release &kp UP>
+                ;
+        };
+
+        // Умение / Инструмент ВНИЗ: зажать ВНИЗ + нажать F
+        silksong_skill_down: silksong_skill_down {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <20>;
+            bindings
+                = <&macro_press &kp DOWN>
+                , <&macro_tap &kp F>
+                , <&macro_release &kp DOWN>
+                ;
+        };
 };
 
  behaviors {
@@ -501,7 +540,7 @@ td_caps: tap_dance_caps {
     &kp DQT       &kp EXCL      &kp AT        &kp HASH      &kp BSLH          &none         &none         &none         &none         &none
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
-                                 &td_caps      &parens_left   &kp UNDER       &none         &none
+                                 &td_caps      &LPAR_RPAR_left  &kp UNDER       &none         &none
 //                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯
       >;
     };
@@ -596,21 +635,20 @@ td_caps: tap_dance_caps {
       display-name = "Gaming";
       bindings = <
 // ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ 
-    &kp ESC       &kp Q         &kp W         &kp E         &kp F             &trans        &trans        &trans        &trans        &trans       
+    &kp ESC       &kp Q         &kp UP        &kp I         &kp M             &kp J       &silksong_skill_up  &kp F   &silksong_skill_down  &kp T
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LCTRL       &kp A         &kp S        &kp D       &kp N5           &trans        &trans        &trans        &trans        &trans       
+    &kp LCTRL     &kp LEFT      &kp DOWN      &kp RIGHT     &none             &kp V         &kp X         &kp C         &kp D         &kp TAB      
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LSHIFT    &kp N1        &kp N2         &kp N3       &kp N4             &trans        &trans        &trans        &trans        &trans       
+    &kp LSHIFT    &none         &none         &none         &none             &none     &silksong_pogo    &none         &none         &none        
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
-                                 &mo  EXTRA     &kp SPACE     &kp R              &trans        &trans        
-//                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯
-      >;
+                                 &mo EXTRA     &kp Z         &kp A             &kp F         &kp S        
+//                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯      >;
     };
 
     gaming_weapon_layer {
       label = "EXTRA";
-      display-name = "Weapons";
+      display-name = "EXTRA";
       bindings = <
 // ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ 
     &kp N1        &kp N2        &kp N3        &kp N4        &kp N5            &trans        &trans        &trans        &trans        &trans       
