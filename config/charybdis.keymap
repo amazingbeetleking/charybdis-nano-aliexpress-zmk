@@ -309,12 +309,29 @@ td_caps: tap_dance_caps {
       layers = <BASE>;
     };
 
+    combo_l_clk_2 {
+      key-positions = <17 18>;
+      bindings = <&mkp LCLK>;
+      layers = <POI>;
+    };
+
     combo_r_clk {
       key-positions = <21 22>;
       bindings = <&mkp RCLK>;
       layers = <BASE>;
     };
 
+    combo_r_clk_2 {
+      key-positions = <27 28>;
+      bindings = <&mkp RCLK>;
+      layers = <POI>;
+    };
+
+    combo_press_F {
+      key-positions = <7 8>;
+      bindings = <&kp F>;
+      layers = <POI>;
+    };
 
     combo_new_window {
       key-positions = <7 8>;
@@ -475,7 +492,7 @@ td_caps: tap_dance_caps {
     &kp DQT       &kp EXCL      &kp AT        &kp HASH      &kp BSLH          &none         &none         &none         &none         &none
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
-                                 &td_caps     &alt_question   &kp UNDER       &none         &none
+                                 &td_caps      &alt_doublequote  &kp UNDER       &none         &none
 //                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯
       >;
     };
@@ -519,14 +536,14 @@ td_caps: tap_dance_caps {
       display-name = "Pointer";
       bindings = <
 // ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    &none         &none         &none         &none         &none             &kp C_MUTE    &none         &none         &none         &none
+    &none         &none         &none         &none         &none              &none        &none         &none         &none         &none
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LGUI      &kp LALT      &kp LCTRL     &kp LSHFT     &none             &kp C_VOL_UP  &mkp LCLK     &mkp RCLK     &none         &none
+    &kp LGUI      &kp LALT      &kp LCTRL     &kp LSHFT     &none             &kp C_VOL_UP  &kp C_PP      &kp LCTRL     &kp LALT       &none
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &none         &kp LC(X)     &kp LC(C)     &kp LC(V)     &none             &kp C_VOL_DN   &kp C_PP      &kp C_STOP    &none         &none
+    &none         &kp LC(X)     &kp LC(C)     &kp LC(V)     &none             &kp C_VOL_DN  &kp C_MUTE    &kp C_STOP     &none         &none
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
-                                 &mo SNI       &msc SCRL_UP   &msc SCRL_DOWN     &kp PG_DN     &kp PG_UP    
+                                 &mo SNI       &msc SCRL_UP   &msc SCRL_DOWN   &kp LS(TAB)   &kp TAB    
 //                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯
       >;
     };
