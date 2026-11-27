@@ -104,7 +104,7 @@ layers:
   - ''
   - ''
   - '&td_caps'
-  - '&alt_question'
+  - '&alt_doublequote'
   - _
   - {type: held}
   - ''
@@ -186,7 +186,7 @@ layers:
   - ''
   - ''
   - ''
-  - $$mdi:volume-off$$
+  - ''
   - ''
   - ''
   - ''
@@ -197,9 +197,9 @@ layers:
   - $$mdi:apple-keyboard-shift$$
   - ''
   - $$mdi:volume-high$$
-  - '&mkp LCLK'
-  - '&mkp RCLK'
-  - ''
+  - $$mdi:play-pause$$
+  - $$mdi:apple-keyboard-control$$
+  - $$mdi:apple-keyboard-option$$
   - ''
   - {type: held}
   - Ctl+X
@@ -207,15 +207,15 @@ layers:
   - Ctl+V
   - ''
   - $$mdi:volume-low$$
-  - $$mdi:play-pause$$
+  - $$mdi:volume-off$$
   - STOP
   - ''
   - ''
   - Sniper
   - '&msc SCRL_UP'
   - '&msc SCRL_DOWN'
-  - PG DN
-  - PG UP
+  - Sft+$$mdi:keyboard-tab$$
+  - $$mdi:keyboard-tab$$
   Scroll:
   - ''
   - ''
@@ -364,13 +364,26 @@ combos:
 - p: [11, 12]
   k: '&mkp LCLK'
   l: [Base]
+- p: [17, 18]
+  k: '&mkp LCLK'
+  l: [Pointer]
+  s: 0.25
 - p: [21, 22]
   k: '&mkp RCLK'
   l: [Base]
   s: 0.25
+- p: [27, 28]
+  k: '&mkp RCLK'
+  l: [Pointer]
+  s: 0.5
+- p: [7, 8]
+  k: F
+  l: [Pointer]
+  s: 0.25
 - p: [7, 8]
   k: Gui+E
   l: [Base, Scroll]
+  s: 0.25
 - p: [20, 21]
   k: Alt+F4
   l: [Base, Navigation]
@@ -380,10 +393,11 @@ combos:
 - p: [17, 18]
   k: Alt+←
   l: [Navigation]
+  s: 0.25
 - p: [27, 28]
   k: Alt+↑
   l: [Navigation]
-  s: 0.25
+  s: 0.5
 - p: [0, 4]
   k: '&studio_unlock'
   l: [Base]
@@ -395,7 +409,7 @@ combos:
 - p: [27, 28]
   k: '&alt_doublequote'
   l: [Base]
-  s: 0.25
+  s: 0.5
 - p: [1, 2]
   k: '&apostrophe'
   l: [Base]

@@ -260,8 +260,8 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </text>
 </g>
 <g class="combo combopos-2">
-<rect rx="6" ry="6" x="602" y="18" width="28" height="26" class="combo"/>
-<text x="616" y="31" class="combo tap">Gui+E</text>
+<rect rx="6" ry="6" x="609" y="19" width="28" height="26" class="combo"/>
+<text x="623" y="32" class="combo tap">Gui+E</text>
 </g>
 <g class="combo combopos-3">
 <rect rx="6" ry="6" x="42" y="141" width="28" height="26" class="combo"/>
@@ -282,8 +282,8 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 <use href="#mdi:backspace-reverse-outline" xlink:href="#mdi:backspace-reverse-outline" x="224" y="140" height="14" width="14.0" class="combo tap glyph mdi:backspace-reverse-outline"/>
 </g>
 <g class="combo combopos-7">
-<rect rx="6" ry="6" x="609" y="131" width="28" height="26" class="combo"/>
-<text x="623" y="144" class="combo tap"><tspan style="font-size: 64%">&amp;alt_doubl…</tspan></text>
+<rect rx="6" ry="6" x="616" y="132" width="28" height="26" class="combo"/>
+<text x="630" y="145" class="combo tap"><tspan style="font-size: 64%">&amp;alt_doubl…</tspan></text>
 </g>
 <g class="combo combopos-8">
 <rect rx="6" ry="6" x="105" y="18" width="28" height="26" class="combo"/>
@@ -572,7 +572,7 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </g>
 <g transform="translate(229, 211) rotate(15.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap"><tspan style="font-size: 64%">&amp;alt_quest…</tspan></text>
+<text x="0" y="0" class="key tap"><tspan style="font-size: 64%">&amp;alt_doubl…</tspan></text>
 </g>
 <g transform="translate(286, 235) rotate(30.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -725,12 +725,12 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 <text x="672" y="154" class="combo tap">Alt+F4</text>
 </g>
 <g class="combo combopos-2">
-<rect rx="6" ry="6" x="602" y="74" width="28" height="26" class="combo"/>
-<text x="616" y="87" class="combo tap">Alt+←</text>
+<rect rx="6" ry="6" x="609" y="75" width="28" height="26" class="combo"/>
+<text x="623" y="88" class="combo tap">Alt+←</text>
 </g>
 <g class="combo combopos-3">
-<rect rx="6" ry="6" x="609" y="131" width="28" height="26" class="combo"/>
-<text x="623" y="144" class="combo tap">Alt+↑</text>
+<rect rx="6" ry="6" x="616" y="132" width="28" height="26" class="combo"/>
+<text x="630" y="145" class="combo tap">Alt+↑</text>
 </g>
 </g>
 </g>
@@ -906,7 +906,6 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </g>
 <g transform="translate(476, 35)" class="key keypos-5">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<use href="#mdi:volume-off" xlink:href="#mdi:volume-off" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:volume-off"/>
 </g>
 <g transform="translate(532, 35)" class="key keypos-6">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -945,18 +944,15 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </g>
 <g transform="translate(532, 91)" class="key keypos-16">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;mkp</tspan><tspan x="0" dy="1.2em">LCLK</tspan>
-</text>
+<use href="#mdi:play-pause" xlink:href="#mdi:play-pause" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:play-pause"/>
 </g>
 <g transform="translate(588, 84)" class="key keypos-17">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;mkp</tspan><tspan x="0" dy="1.2em">RCLK</tspan>
-</text>
+<use href="#mdi:apple-keyboard-control" xlink:href="#mdi:apple-keyboard-control" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:apple-keyboard-control"/>
 </g>
 <g transform="translate(644, 91)" class="key keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<use href="#mdi:apple-keyboard-option" xlink:href="#mdi:apple-keyboard-option" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:apple-keyboard-option"/>
 </g>
 <g transform="translate(700, 105)" class="key keypos-19">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -985,7 +981,7 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </g>
 <g transform="translate(532, 147)" class="key keypos-26">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<use href="#mdi:play-pause" xlink:href="#mdi:play-pause" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:play-pause"/>
+<use href="#mdi:volume-off" xlink:href="#mdi:volume-off" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:volume-off"/>
 </g>
 <g transform="translate(588, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1016,15 +1012,27 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </g>
 <g transform="translate(442, 235) rotate(-30.0)" class="key keypos-33">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">PG</tspan><tspan x="0" dy="1.2em">DN</tspan>
-</text>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:keyboard-tab"/>
 </g>
 <g transform="translate(499, 211) rotate(-15.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">PG</tspan><tspan x="0" dy="1.2em">UP</tspan>
+<use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:keyboard-tab"/>
+</g>
+<g class="combo combopos-0">
+<rect rx="6" ry="6" x="609" y="75" width="28" height="26" class="combo"/>
+<text x="623" y="88" class="combo tap">
+<tspan x="623" dy="-0.6em">&amp;mkp</tspan><tspan x="623" dy="1.2em">LCLK</tspan>
 </text>
+</g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="616" y="132" width="28" height="26" class="combo"/>
+<text x="630" y="145" class="combo tap">
+<tspan x="630" dy="-0.6em">&amp;mkp</tspan><tspan x="630" dy="1.2em">RCLK</tspan>
+</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="609" y="19" width="28" height="26" class="combo"/>
+<text x="623" y="32" class="combo tap">F</text>
 </g>
 </g>
 </g>
@@ -1157,8 +1165,8 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </text>
 </g>
 <g class="combo combopos-0">
-<rect rx="6" ry="6" x="602" y="18" width="28" height="26" class="combo"/>
-<text x="616" y="31" class="combo tap">Gui+E</text>
+<rect rx="6" ry="6" x="609" y="19" width="28" height="26" class="combo"/>
+<text x="623" y="32" class="combo tap">Gui+E</text>
 </g>
 </g>
 </g>
