@@ -104,7 +104,7 @@ layers:
   - ''
   - ''
   - '&td_caps'
-  - '&alt_doublequote'
+  - '&parens_left'
   - _
   - {type: held}
   - ''
