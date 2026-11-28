@@ -609,14 +609,14 @@ td_caps: tap_dance_caps {
       display-name = "Gaming";
       bindings = <
 // ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ 
-    &kp ESC       &kp Q         &kp UP        &kp I         &kp M             &kp J       &silksong_skill_up  &kp F   &silksong_skill_down  &kp T
+    &kp ESC       &kp Q         &kp UP        &kp I         &kp M             &kp J         &silksong_skill_up  &kp F   &silksong_skill_down  &kp T
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LCTRL     &kp LEFT      &kp DOWN      &kp RIGHT     &none             &kp V         &kp X         &kp C         &kp D         &kp TAB      
+    &kp LCTRL     &kp LEFT      &kp DOWN      &kp RIGHT     &none             &kp V         &kp X         &kp C        &silksong_pogo         &kp TAB      
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LSHIFT    &none         &none         &none         &none             &none     &silksong_pogo    &none         &none         &none        
+    &kp LSHIFT    &none         &none         &none         &none             &none        &silksong_skill_up  &kp F   &silksong_skill_down    &none  
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
-                                 &mo EXTRA     &kp A         &kp Z             &kp F         &kp S        
+                                 &mo EXTRA     &kp A         &kp Z             &kp D        &kp S        
 //                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯   
     >;
        };
