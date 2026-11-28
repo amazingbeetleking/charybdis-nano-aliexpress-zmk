@@ -359,12 +359,6 @@ td_caps: tap_dance_caps {
     };
 
 
-    combo_press_F {
-      key-positions = <7 8>;
-      bindings = <&kp F>;
-      layers = <POI>;
-    };
-
     combo_new_window {
       key-positions = <7 8>;
       bindings = <&kp LG(E)>;
@@ -550,9 +544,9 @@ td_caps: tap_dance_caps {
 // ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
     &none         &none         &none         &none         &none             &kp C_MUTE    &kp LCTRL     &kp LALT      &none         &none
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LGUI      &kp LALT      &kp LCTRL     &kp LSHFT     &none             &kp C_VOL_UP  &mkp LCLK     &mkp RCLK     &none         &none
+    &kp LGUI      &kp LALT      &kp LCTRL     &kp LSHFT     &none             &kp C_VOL_UP  &mkp LCLK     &mkp RCLK     &kp F          &none
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &none         &kp LC(X)     &kp LC(C)     &kp LC(V)     &none             &kp C_VOL_DN   &kp C_PP      &kp C_STOP    &none         &none
+    &none         &kp LC(X)     &kp LC(C)     &kp LC(V)     &none             &kp C_VOL_DN   &kp C_PP      &kp C_STOP   &none         &none
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
                                  &mo SNI       &msc SCRL_UP   &msc SCRL_DOWN   &kp LS(TAB)   &kp TAB    
