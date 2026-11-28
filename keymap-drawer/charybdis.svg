@@ -260,8 +260,8 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </text>
 </g>
 <g class="combo combopos-2">
-<rect rx="6" ry="6" x="609" y="19" width="28" height="26" class="combo"/>
-<text x="623" y="32" class="combo tap">Gui+E</text>
+<rect rx="6" ry="6" x="602" y="18" width="28" height="26" class="combo"/>
+<text x="616" y="31" class="combo tap">Gui+E</text>
 </g>
 <g class="combo combopos-3">
 <rect rx="6" ry="6" x="42" y="141" width="28" height="26" class="combo"/>
@@ -959,6 +959,7 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </g>
 <g transform="translate(644, 91)" class="key keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">F</text>
 </g>
 <g transform="translate(700, 105)" class="key keypos-19">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1023,10 +1024,6 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 <g transform="translate(499, 211) rotate(-15.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <use href="#mdi:keyboard-tab" xlink:href="#mdi:keyboard-tab" x="-7" y="-7" height="14" width="14.0" class="key tap glyph mdi:keyboard-tab"/>
-</g>
-<g class="combo combopos-0">
-<rect rx="6" ry="6" x="609" y="19" width="28" height="26" class="combo"/>
-<text x="623" y="32" class="combo tap">F</text>
 </g>
 </g>
 </g>
@@ -1159,8 +1156,8 @@ path.combo { stroke-width: 1; stroke:#A65437; fill: none; }
 </text>
 </g>
 <g class="combo combopos-0">
-<rect rx="6" ry="6" x="609" y="19" width="28" height="26" class="combo"/>
-<text x="623" y="32" class="combo tap">Gui+E</text>
+<rect rx="6" ry="6" x="602" y="18" width="28" height="26" class="combo"/>
+<text x="616" y="31" class="combo tap">Gui+E</text>
 </g>
 </g>
 </g>

@@ -199,7 +199,7 @@ layers:
   - $$mdi:volume-high$$
   - '&mkp LCLK'
   - '&mkp RCLK'
-  - ''
+  - F
   - ''
   - {type: held}
   - Ctl+X
@@ -335,13 +335,8 @@ combos:
   k: '&mkp RCLK'
   l: [Base]
 - p: [7, 8]
-  k: F
-  l: [Pointer]
-  s: 0.25
-- p: [7, 8]
   k: Gui+E
   l: [Base, Scroll]
-  s: 0.25
 - p: [20, 21]
   k: Alt+F4
   l: [Base, Navigation]
