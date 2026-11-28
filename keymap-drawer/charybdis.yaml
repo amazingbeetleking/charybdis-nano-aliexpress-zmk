@@ -186,9 +186,9 @@ layers:
   - ''
   - ''
   - ''
-  - ''
-  - ''
-  - ''
+  - $$mdi:volume-off$$
+  - $$mdi:apple-keyboard-control$$
+  - $$mdi:apple-keyboard-option$$
   - ''
   - ''
   - $$mdi:apple-keyboard-command$$
@@ -197,9 +197,9 @@ layers:
   - $$mdi:apple-keyboard-shift$$
   - ''
   - $$mdi:volume-high$$
-  - $$mdi:play-pause$$
-  - $$mdi:apple-keyboard-control$$
-  - $$mdi:apple-keyboard-option$$
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - ''
   - ''
   - {type: held}
   - Ctl+X
@@ -207,7 +207,7 @@ layers:
   - Ctl+V
   - ''
   - $$mdi:volume-low$$
-  - $$mdi:volume-off$$
+  - $$mdi:play-pause$$
   - STOP
   - ''
   - ''
