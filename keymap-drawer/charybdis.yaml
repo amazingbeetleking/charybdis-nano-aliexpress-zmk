@@ -288,9 +288,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Gaming: ['$$mdi:keyboard-esc$$', Q, '$$mdi:arrow-up-bold$$', I, M, J, '&silksong_skill_up', F, '&silksong_skill_down', T, '$$mdi:apple-keyboard-control$$', '$$mdi:arrow-left-bold$$',
-    '$$mdi:arrow-down-bold$$', '$$mdi:arrow-right-bold$$', '', V, X, C, '&silksong_pogo', '$$mdi:keyboard-tab$$', '$$mdi:apple-keyboard-shift$$', '', '', '', '',
-    '', '&silksong_skill_up', F, '&silksong_skill_down', '', EXTRA, A, Z, D, S]
+  Gaming: ['$$mdi:keyboard-esc$$', '&silksong_skill_down', F, '&silksong_skill_up', T, J, Q, '$$mdi:arrow-up-bold$$', I, '', '$$mdi:keyboard-tab$$', '&silksong_pogo',
+    C, X, V, M, '$$mdi:arrow-left-bold$$', '$$mdi:arrow-down-bold$$', '$$mdi:arrow-right-bold$$', '', '', '&silksong_skill_down', F, '&silksong_skill_up', '', '',
+    '', '', '', '', EXTRA, S, A, D, Z]
   EXTRA:
   - '1'
   - '2'
