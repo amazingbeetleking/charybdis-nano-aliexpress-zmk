@@ -331,17 +331,9 @@ combos:
 - p: [11, 12]
   k: '&mkp LCLK'
   l: [Base]
-- p: [17, 18]
-  k: '&mkp LCLK'
-  l: [Pointer]
-  s: 0.25
 - p: [21, 22]
   k: '&mkp RCLK'
   l: [Base]
-- p: [27, 28]
-  k: '&mkp RCLK'
-  l: [Pointer]
-  s: 0.5
 - p: [7, 8]
   k: F
   l: [Pointer]
@@ -359,11 +351,10 @@ combos:
 - p: [17, 18]
   k: Alt+←
   l: [Navigation]
-  s: 0.25
 - p: [27, 28]
   k: Alt+↑
   l: [Navigation]
-  s: 0.5
+  s: 0.25
 - p: [0, 4]
   k: '&studio_unlock'
   l: [Base]
@@ -374,7 +365,7 @@ combos:
 - p: [27, 28]
   k: '&alt_doublequote'
   l: [Base]
-  s: 0.5
+  s: 0.25
 - p: [1, 2]
   k: '&apostrophe'
   l: [Base]
