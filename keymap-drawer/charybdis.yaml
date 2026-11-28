@@ -104,7 +104,7 @@ layers:
   - ''
   - ''
   - '&td_caps'
-  - '&parens_left'
+  - '&LPAR_RPAR_left'
   - _
   - {type: held}
   - ''
@@ -168,7 +168,7 @@ layers:
   - KP NUM
   - F22
   - F23
-  - '24'
+  - F24
   - ''
   - '&td_caps'
   - F1
@@ -288,43 +288,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Gaming:
-  - $$mdi:keyboard-esc$$
-  - Q
-  - W
-  - E
-  - F
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - $$mdi:apple-keyboard-control$$
-  - A
-  - S
-  - D
-  - '5'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - $$mdi:apple-keyboard-shift$$
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Weapons
-  - $$mdi:keyboard-space$$
-  - R
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  Weapons:
+  Gaming: ['$$mdi:keyboard-esc$$', Q, '$$mdi:arrow-up-bold$$', I, M, J, '&silksong_skill_up', F, '&silksong_skill_down', T, '$$mdi:apple-keyboard-control$$', '$$mdi:arrow-left-bold$$',
+    '$$mdi:arrow-down-bold$$', '$$mdi:arrow-right-bold$$', '', V, X, C, D, '$$mdi:keyboard-tab$$', '$$mdi:apple-keyboard-shift$$', '', '', '', '', '', '&silksong_pogo',
+    '', '', '', EXTRA, Z, A, F, S]
+  EXTRA:
   - '1'
   - '2'
   - '3'
