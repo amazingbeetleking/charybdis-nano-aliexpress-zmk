@@ -351,11 +351,6 @@ td_caps: tap_dance_caps {
       layers = <BASE>;
     };
 
-    combo_l_clk_2 {
-      key-positions = <17 18>;
-      bindings = <&mkp LCLK>;
-      layers = <POI>;
-    };
 
     combo_r_clk {
       key-positions = <21 22>;
@@ -363,11 +358,6 @@ td_caps: tap_dance_caps {
       layers = <BASE>;
     };
 
-    combo_r_clk_2 {
-      key-positions = <27 28>;
-      bindings = <&mkp RCLK>;
-      layers = <POI>;
-    };
 
     combo_press_F {
       key-positions = <7 8>;
