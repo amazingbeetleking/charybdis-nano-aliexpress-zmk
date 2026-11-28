@@ -593,15 +593,15 @@ td_caps: tap_dance_caps {
       display-name = "Gaming";
       bindings = <
 // ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ 
-    &kp ESC       &kp Q         &kp UP        &kp I         &kp M             &kp J         &silksong_skill_up  &kp F   &silksong_skill_down  &kp T
+    &kp ESC     &silksong_skill_down  &kp F   &silksong_skill_up  &kp T        &kp J        &kp Q         &kp UP        &kp I         &none
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LCTRL     &kp LEFT      &kp DOWN      &kp RIGHT     &none             &kp V         &kp X         &kp C        &silksong_pogo         &kp TAB      
+    &kp TAB     &silksong_pogo  &kp C         &kp X         &kp V             &kp M         &kp LEFT      &kp DOWN     &kp RIGHT     &none           
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LSHIFT    &none         &none         &none         &none             &none        &silksong_skill_up  &kp F   &silksong_skill_down    &none  
+    &none     &silksong_skill_down  &kp F   &silksong_skill_up   &none         &none         &none         &none         &none         &none 
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
-                                 &mo EXTRA     &kp A         &kp Z             &kp D        &kp S        
-//                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯   
+                                 &mo EXTRA     &kp S         &kp A             &kp D        &kp Z        
+//                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯ 
     >;
        };
 
