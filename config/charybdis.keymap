@@ -1,15 +1,9 @@
-#include <dt-bindings/zmk/mouse.h>
-#include <behaviors/mouse_keys.dtsi>
 #include <behaviors.dtsi>
-#include <dt-bindings/zmk/bt.h>
+#include <behaviors/mouse_keys.dtsi>
 #include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/mouse.h>
-#include <behaviors/mouse_keys.dtsi>
-#include <behaviors.dtsi>
-#include <dt-bindings/zmk/bt.h>
-#include <dt-bindings/zmk/keys.h>
-#include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
 
 / {
@@ -571,7 +565,7 @@ td_caps: tap_dance_caps {
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     &hml LGUI F18  &hml LALT F19  &hml LCTRL F20 &hml LSHFT F21  &none        &kp INS       &hmr RSHFT F4 &hmr RCTRL F5  &hmr RALT F6   &hmr RGUI F11
  //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp KP_NUM       &kp F22      &kp F23       &kp 24        &none           &td_caps       &kp F1        &kp F2        &kp F3        &kp F10
+    &kp KP_NUM       &kp F22      &kp F23       &kp F24        &none           &td_caps       &kp F1        &kp F2        &kp F3        &kp F10
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
                                  &trans        &trans        &trans            &alt_em_dash  &kp PIPE
@@ -643,8 +637,9 @@ td_caps: tap_dance_caps {
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
                                  &mo EXTRA     &kp Z         &kp A             &kp F         &kp S        
-//                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯      >;
-    };
+//                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯   
+    >;
+       };
 
     gaming_weapon_layer {
       label = "EXTRA";
