@@ -331,6 +331,22 @@ alt_greater: alt_greater {
   keep-mods = <(MOD_LCTL|MOD_RCTL|MOD_LALT|MOD_RALT)>;
 };
 
+ ctrl_alt_tab_scr_layer: ctrl_alt_tab_scr_layer {
+  compatible = "zmk,behavior-mod-morph";
+  #binding-cells = <0>;
+  bindings = <&msc SCRL_DOWN>, <&kp TAB>;
+  mods = <(MOD_LCTL|MOD_RCTL|MOD_LALT|MOD_RALT)>;
+  keep-mods = <(MOD_LCTL|MOD_RCTL|MOD_LALT|MOD_RALT)>;
+};
+
+ shift_ctrl_alt_tab_scr_layer: shift_ctrl_alt_tab_scr_layer {
+  compatible = "zmk,behavior-mod-morph";
+  #binding-cells = <0>;
+  bindings = <&trans>, <&kp LS(TAB)>;
+  mods = <(MOD_LCTL|MOD_RCTL|MOD_LALT|MOD_RALT)>;
+  keep-mods = <(MOD_LCTL|MOD_RCTL|MOD_LALT|MOD_RALT)>;
+};
+
 td_caps: tap_dance_caps {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
