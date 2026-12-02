@@ -103,7 +103,7 @@ layers:
   - ''
   - ''
   - ''
-  - '&td_caps'
+  - '&caps_word'
   - '&LPAR_RPAR_left'
   - _
   - {type: held}
@@ -209,7 +209,7 @@ layers:
   - $$mdi:volume-low$$
   - $$mdi:play-pause$$
   - STOP
-  - ''
+  - {t: Scroll, h: toggle}
   - ''
   - Sniper
   - '&msc SCRL_UP'
@@ -245,7 +245,7 @@ layers:
   - ''
   - ''
   - ''
-  - ''
+  - {t: ▽, type: trans}
   - ''
   - {type: held}
   - '&msc SCRL_UP'
