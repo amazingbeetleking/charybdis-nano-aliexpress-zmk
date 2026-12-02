@@ -247,7 +247,7 @@ layers:
   - ''
   - {t: ▽, type: trans}
   - ''
-  - {t: '&ls(tab)_2', type: held}
+  - {t: ▽, s: 'Sft+$$mdi:keyboard-tab$$', type: held}
   - '&msc SCRL_UP'
   - {t: '&msc SCRL_DOWN', s: '$$mdi:keyboard-tab$$'}
   - PG DN
