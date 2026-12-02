@@ -247,9 +247,9 @@ layers:
   - ''
   - {t: ▽, type: trans}
   - ''
-  - {type: held}
+  - {t: '&ls(tab)_2', type: held}
   - '&msc SCRL_UP'
-  - '&msc SCRL_DOWN'
+  - {t: '&msc SCRL_DOWN', s: '$$mdi:keyboard-tab$$'}
   - PG DN
   - PG UP
   Sniper:
