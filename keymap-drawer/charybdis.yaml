@@ -187,8 +187,8 @@ layers:
   - ''
   - ''
   - $$mdi:volume-off$$
-  - $$mdi:apple-keyboard-control$$
-  - $$mdi:apple-keyboard-option$$
+  - ''
+  - ''
   - ''
   - ''
   - $$mdi:apple-keyboard-command$$
@@ -199,7 +199,7 @@ layers:
   - $$mdi:volume-high$$
   - '&mkp LCLK'
   - '&mkp RCLK'
-  - F
+  - {t: F, h: '$$mdi:apple-keyboard-option$$'}
   - ''
   - {type: held}
   - Ctl+X
@@ -214,8 +214,8 @@ layers:
   - Sniper
   - '&msc SCRL_UP'
   - '&msc SCRL_DOWN'
-  - Sft+$$mdi:keyboard-tab$$
-  - $$mdi:keyboard-tab$$
+  - {t: 'Sft+Ctl+$$mdi:keyboard-tab$$', s: 'Sft+$$mdi:keyboard-tab$$'}
+  - {t: 'Ctl+$$mdi:keyboard-tab$$', s: '$$mdi:keyboard-tab$$'}
   Scroll:
   - ''
   - ''
