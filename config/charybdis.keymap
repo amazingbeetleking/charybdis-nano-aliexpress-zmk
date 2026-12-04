@@ -347,6 +347,23 @@ tab_2: tab_2 {
   keep-mods = <(MOD_LCTL|MOD_RCTL|MOD_LALT|MOD_RALT)>;
 };
 
+// shift_alt_tab_poi_layer
+ sat_poi: sat_poi {
+  compatible = "zmk,behavior-mod-morph";
+  #binding-cells = <0>;
+  bindings = <&kp LS(LC(TAB))>, <&kp LS(TAB)>;
+  mods = <MOD_RALT>;
+  keep-mods = <MOD_RALT>;
+};
+
+// alt_tab_poi_layer
+ at_poi: at_poi {
+  compatible = "zmk,behavior-mod-morph";
+  #binding-cells = <0>;
+  bindings = <&kp LC(TAB)>, <&kp TAB>;
+  mods = <MOD_RALT>;
+  keep-mods = <MOD_RALT>;
+};
 td_caps: tap_dance_caps {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
@@ -558,14 +575,14 @@ td_caps: tap_dance_caps {
       display-name = "Pointer";
       bindings = <
 // ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    &none         &none         &none         &none         &none             &kp C_MUTE    &kp LCTRL     &kp LALT      &none         &none
+    &none         &none         &none         &none         &none             &kp C_MUTE    &none         &none         &none         &none
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &kp LGUI      &kp LALT      &kp LCTRL     &kp LSHFT     &none             &kp C_VOL_UP  &mkp LCLK     &mkp RCLK     &kp F         &none
+    &kp LGUI      &kp LALT      &kp LCTRL     &kp LSHFT     &none             &kp C_VOL_UP  &mkp LCLK     &mkp RCLK     &hmr RALT F   &none
 // ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &none         &kp LC(X)     &kp LC(C)     &kp LC(V)     &none             &kp C_VOL_DN   &kp C_PP      &kp C_STOP   &tog SCR      &none
+    &none         &kp LC(X)     &kp LC(C)     &kp LC(V)     &none             &kp C_VOL_DN  &kp C_PP      &kp C_STOP    &tog SCR      &none
 // ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────┴─────────────┴─────────────┴─────────────╯
 //                              ╭─────────────┬─────────────┬─────────────╮   ╭─────────────┬─────────────╮
-                                 &mo SNI       &msc SCRL_UP   &msc SCRL_DOWN   &kp LS(TAB)   &kp TAB    
+                                 &mo SNI       &msc SCRL_UP   &msc SCRL_DOWN   &sat_poi      &at_poi    
 //                              ╰─────────────┴─────────────┴─────────────╯   ╰─────────────┴─────────────╯
       >;
     };
